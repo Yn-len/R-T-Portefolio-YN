@@ -1122,3 +1122,85 @@ button {
     transform: none;
   }
 }
+/* ============================================================
+   TAILLES DE TEXTE - ajustements (a coller tout a la fin)
+   ============================================================ */
+
+.eyebrow,
+.section-index {
+  font-size: 12px;
+}
+
+.timeline-meta,
+.timeline-type,
+.scroll-cue,
+.skill-no {
+  font-size: 11px;
+}
+
+.skill-tag,
+.art-top,
+.art-bottom,
+.portrait-caption,
+.footer,
+.contact-link>span {
+  font-size: 10px;
+}
+
+.nav-link,
+.nav-contact,
+.hero-kicker,
+.fact-number {
+  font-size: 13px;
+}
+
+.fact-label,
+.button,
+.contact-cv {
+  font-size: 12px;
+}
+
+.skill-card p {
+  font-size: 13px;
+}
+
+.contact-text,
+.timeline-content>p:not(.timeline-type),
+.contact-link strong {
+  font-size: 14px;
+}
+
+.section-intro,
+.about-copy>p:not(.lead) {
+  font-size: 15px;
+}
+
+.hero-description {
+  font-size: 16px;
+}
+
+/* Mobile : ces regles doivent rester APRES le bloc ci-dessus */
+@media (max-width: 700px) {
+  .eyebrow {
+    font-size: 10px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .fact-label {
+    font-size: 11px;
+  }
+
+  .contact-link strong {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .art-top,
+  .art-bottom {
+    font-size: 9px;
+  }
+}
