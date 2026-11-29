@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --bg: #acaeb5;
+  --bg: #373f47;
   --panel: #10151c;
   --panel-2: #151c25;
   --text: #f1f3f5;
-  --muted: #3d4650;
+  --muted: #929ca8;
   --soft: #66717d;
-  --line: rgba(222,232,241,.13);
+  --line: rgba(9,11,15,.82);
   --cyan: #8deaff;
   --silver: #c9d1d8;
   --mono: 'DM Mono',monospace;
