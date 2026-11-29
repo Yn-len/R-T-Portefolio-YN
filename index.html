@@ -34,6 +34,7 @@
         <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO PERSONNEL <span class="eyebrow-line"></span> 2026</p>
         <p class="hero-kicker">Étudiant en réseaux & télécommunications</p>
         <h1>NISSAM<br><span>YAINSSA</span></h1>
+        
         <div class="hero-bottom">
           <p class="hero-description">Je construis mes bases en informatique, réseaux et systèmes avec un objectif : évoluer vers la cybersécurité.</p>
           <div class="hero-actions">
@@ -43,21 +44,35 @@
         </div>
       </div>
 
-      <div class="hero-art reveal" aria-label="Composition graphique abstraite en trois dimensions">
+      <      <div class="hero-art reveal" aria-label="Carte stylisée reliant Mayotte à Béziers">
         <div class="art-top"><span>YN / 001</span><span>NETWORKS · SYSTEMS · SECURITY</span></div>
         <div class="orb-scene">
-          <div class="orb-shadow"></div>
-          <div class="orb">
-            <div class="orb-shine"></div>
-            <div class="orb-ring"></div>
-          </div>
-          <div class="orbit orbit-a"></div>
-          <div class="orbit orbit-b"></div>
-          <span class="orb-point point-a"></span>
-          <span class="orb-point point-b"></span>
-          <span class="cross cross-a">+</span>
-          <span class="cross cross-b">+</span>
+          <svg class="route-map" viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trajet de Mayotte à Béziers, environ 7 500 kilomètres">
+            <!-- Equateur -->
+            <line class="map-grid" x1="20" y1="297" x2="380" y2="297"/>
+            <text class="map-tiny" x="22" y="291">ÉQUATEUR</text>
+
+            <!-- Trajet en pointillés (de Mayotte vers Béziers) -->
+            <path class="map-route" d="M329 363 Q 320 130 54 74"/>
+
+            <!-- Béziers -->
+            <circle class="map-pulse" cx="54" cy="74" r="6"/>
+            <circle class="map-dot" cx="54" cy="74" r="4"/>
+            <text class="map-name" x="46" y="48">BÉZIERS</text>
+            <text class="map-coord" x="46" y="62">43°20′ N · 3°13′ E</text>
+
+            <!-- Mayotte -->
+            <circle class="map-pulse map-pulse-b" cx="329" cy="363" r="6"/>
+            <circle class="map-dot" cx="329" cy="363" r="4"/>
+            <text class="map-name map-end" x="313" y="359">MAYOTTE</text>
+            <text class="map-coord map-end" x="313" y="375">12°47′ S · 45°10′ E</text>
+
+            <!-- Distance -->
+            <text class="map-tiny map-mid map-end" x="270" y="212">≈ 7 500 KM</text>
+          </svg>
         </div>
+        <div class="art-bottom"><span>FIG. 01 — MAYOTTE → BÉZIERS</span><span>43°20' N / 3°13' E</span></div>
+      </div>
       <a class="scroll-cue" href="#apropos"><span></span> FAIRE DÉFILER</a>
     </section>
 
