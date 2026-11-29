@@ -4,7 +4,7 @@
   --bg: #acaeb5;
   --panel: #10151c;
   --panel-2: #151c25;
-  --text: #f1f3f5;
+  --text: #05090d;
   --muted: #929ca8;
   --soft: #66717d;
   --line: rgba(222,232,241,.13);
@@ -113,7 +113,7 @@ button {
 
 .nav-contact:hover {
   background: var(--cyan);
-  color: #071016;
+  color: #91aaba;
 }
 
 .nav-contact span {
