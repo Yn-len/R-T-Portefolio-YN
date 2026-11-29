@@ -1275,6 +1275,23 @@ button {
   fill: var(--silver);
 }
 
+.map-land {
+  fill: rgba(141,234,255,.07);
+  stroke: rgba(141,234,255,.5);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.map-lead {
+  stroke: var(--soft);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+
+.map-center {
+  text-anchor: middle;
+}
+
 @keyframes route-flow {
   to {
     stroke-dashoffset: -22;
@@ -1292,4 +1309,5 @@ button {
     opacity: 0;
   }
 }
+
 
