@@ -4,53 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b0f">
-  <meta name="description" content="Portfolio de Nissam Yainssa, étudiant en BUT Réseaux et Télécommunications, intéressé par les réseaux, les systèmes et la cybersécurité.">
+  <meta name="description" content="Portfolio de Nissam Yainssa, étudiant en BUT Réseaux et Télécommunications, intéressé par les réseaux, les systèmes et la cybersécurité." data-i18n-attr="content:meta_desc">
   <title>Nissam Yainssa — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="i18n.js" defer></script>
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
   <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">N<span>.</span>Y</a>
-    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil" data-i18n-attr="aria-label:brand_aria">N<span>.</span>Y</a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation" data-i18n-attr="aria-label:menu_aria">
       <span></span><span></span>
     </button>
-    <nav class="navigation" id="navigation" aria-label="Navigation principale">
-      <a class="nav-link active" href="#accueil">HOME</a>
-      <a class="nav-link" href="#apropos">ABOUT</a>
-      <a class="nav-link" href="#parcours">Carrer</a>
-      <a class="nav-link" href="#competences">Skills</a>
-      <a class="nav-contact" href="#contact">CONTACTS<span>↗</span></a>
+    <nav class="navigation" id="navigation" aria-label="Navigation principale" data-i18n-attr="aria-label:nav_aria">
+      <a class="nav-link active" href="#accueil" data-i18n="nav_home">ACCUEIL</a>
+      <a class="nav-link" href="#apropos" data-i18n="nav_about">À PROPOS</a>
+      <a class="nav-link" href="#parcours" data-i18n="nav_career">PARCOURS</a>
+      <a class="nav-link" href="#competences" data-i18n="nav_skills">COMPÉTENCES</a>
+      <a class="nav-contact" href="#contact" data-i18n="nav_contact">CONTACT<span>↗</span></a>
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Passer le site en anglais" data-i18n-attr="aria-label:lang_aria">EN</button>
     </nav>
   </header>
 
   <main>
     <section class="hero section" id="accueil">
       <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="status-dot"></span> PORTFOLIO PERSONNEL <span class="eyebrow-line"></span> 2026</p>
-        <p class="hero-kicker">Student in Networks & Telecommunications</p>
+        <p class="eyebrow" data-i18n="eyebrow"><span class="status-dot"></span> PORTFOLIO PERSONNEL <span class="eyebrow-line"></span> 2026</p>
+        <p class="hero-kicker" data-i18n="hero_kicker">Étudiant en Réseaux &amp; Télécommunications</p>
         <h1>NISSAM<br><span>YAINSSA</span></h1>
-        
+
         <div class="hero-bottom">
-          <p class="hero-description">I am building my foundations in computer science, networks and systems with one goal: to move towards cybersecurity.</p>
+          <p class="hero-description" data-i18n="hero_desc">Je construis mes bases en informatique, réseaux et systèmes avec un objectif : me diriger vers la cybersécurité.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#apropos">Discover my profile <span>↘</span></a>
-            <a class="button button-quiet" href="CV 2026.pdf" target="_blank" rel="noopener">My CV<span>↗</span></a>
+            <a class="button button-primary" href="#apropos" data-i18n="btn_profile">Découvrir mon profil <span>↘</span></a>
+            <a class="button button-quiet" href="CV 2026.pdf" target="_blank" rel="noopener" data-i18n="btn_cv">Mon CV<span>↗</span></a>
           </div>
         </div>
       </div>
 
-        <div class="hero-art reveal" aria-label="Carte stylisée reliant Mayotte à Béziers">
-        <div class="art-top"><span>YN / 001</span><span>NETWORKS · SYSTEMS · SECURITY</span></div>
+      <div class="hero-art reveal" aria-label="Carte stylisée reliant Mayotte à Béziers" data-i18n-attr="aria-label:map_aria">
+        <div class="art-top"><span>YN / 001</span><span data-i18n="art_top">RÉSEAUX · SYSTÈMES · SÉCURITÉ</span></div>
         <div class="orb-scene">
-          <svg class="route-map" viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trajet de Mayotte à Béziers, environ 7 500 kilomètres">
+          <svg class="route-map" viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trajet de Mayotte à Béziers, environ 7 500 kilomètres" data-i18n-attr="aria-label:svg_aria">
             <!-- Equateur -->
             <line class="map-grid" x1="20" y1="297" x2="380" y2="297"/>
-            <text class="map-tiny" x="22" y="291">ECUADOR</text>
+            <text class="map-tiny" x="22" y="291" data-i18n="map_equator">ÉQUATEUR</text>
 
             <!-- Trajet en pointillés (de Mayotte vers Béziers) -->
             <path class="map-route" d="M329 363 Q 320 130 54 74"/>
@@ -68,33 +70,33 @@
             <text class="map-coord map-end" x="313" y="375">12°47′ S · 45°10′ E</text>
 
             <!-- Distance -->
-            <text class="map-tiny map-mid map-end" x="270" y="212">≈ 7 500 KM</text>
+            <text class="map-tiny map-mid map-end" x="270" y="212" data-i18n="map_distance">≈ 7 500 KM</text>
           </svg>
         </div>
         <div class="art-bottom"><span>FIG. 01 — MAYOTTE → BÉZIERS</span><span>43°20' N / 3°13' E</span></div>
       </div>
-      <a class="scroll-cue" href="#apropos"><span></span> SCROLL</a>
+      <a class="scroll-cue" href="#apropos" data-i18n="scroll"><span></span> DÉFILER</a>
     </section>
 
     <section class="section about-section" id="apropos">
       <div class="section-head reveal">
-        <p class="section-index">01 / ABOUT</p>
-        <h2>acquire.<br><span>Build knowledge.</span>Progress.</h2>
+        <p class="section-index" data-i18n="about_index">01 / À PROPOS</p>
+        <h2 data-i18n="about_title">Acquérir.<br><span>Construire des connaissances.</span> Progresser.</h2>
       </div>
       <div class="about-layout">
         <div class="portrait-frame reveal">
-          <img src="file_0000000030c08210a31fe76388f4bcc6.png" alt="Portrait de Nissam Yainssa" onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+          <img src="file_0000000030c08210a31fe76388f4bcc6.png" alt="Portrait de Nissam Yainssa" data-i18n-attr="alt:portrait_alt" onerror="this.style.display='none';this.nextElementSibling.hidden=false">
           <div class="portrait-fallback" hidden>YN<span>_</span></div>
-          <div class="portrait-caption"><span>NISSAM YAINSSA</span><span>ÉTUDIANT · IUT BÉZIERS</span></div>
+          <div class="portrait-caption"><span>NISSAM YAINSSA</span><span data-i18n="portrait_caption">ÉTUDIANT · IUT BÉZIERS</span></div>
         </div>
         <div class="about-copy reveal">
-          <p class="lead">I am a first-year student in Three years technical degree Networks and Telecommunications program at the University Institute of Technology of Béziers.</p>
-          <p>After studying applied sciences in high school, I chose to switch to computer science. This transition allowed me to discover a field in which I want to learn, practice, and continuously improve.</p>
-          <p>I am particularly interested in networks, Linux, systems, and programming. Ultimately, I would like to move into cybersecurity, first building a solid technical foundation.</p>
+          <p class="lead" data-i18n="about_lead">Je suis étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Béziers.</p>
+          <p data-i18n="about_p1">Après des études d'arts appliqués au lycée, j'ai choisi de me réorienter vers l'informatique. Cette transition m'a permis de découvrir un domaine dans lequel je veux apprendre, pratiquer et progresser en continu.</p>
+          <p data-i18n="about_p2">Je m'intéresse particulièrement aux réseaux, à Linux, aux systèmes et à la programmation. À terme, j'aimerais me diriger vers la cybersécurité, en construisant d'abord une base technique solide.</p>
           <div class="about-facts">
-            <div><span class="fact-number">01</span><span class="fact-label">Learning by doing</span></div>
-            <div><span class="fact-number">02</span><span class="fact-label">Understand before automating</span></div>
-            <div><span class="fact-number">03</span><span class="fact-label">Progress step by step</span></div>
+            <div><span class="fact-number">01</span><span class="fact-label" data-i18n="fact1">Apprendre en faisant</span></div>
+            <div><span class="fact-number">02</span><span class="fact-label" data-i18n="fact2">Comprendre avant d'automatiser</span></div>
+            <div><span class="fact-number">03</span><span class="fact-label" data-i18n="fact3">Progresser pas à pas</span></div>
           </div>
         </div>
       </div>
@@ -102,36 +104,36 @@
 
     <section class="section path-section" id="parcours">
       <div class="section-head reveal">
-        <p class="section-index">02 / PARCOURS</p>
-        <h2>A career with<span>steady progression</span></h2>
-        <p class="section-intro">The steps that gradually led me towards careers in networking and cybersecurity.</p>
+        <p class="section-index" data-i18n="path_index">02 / PARCOURS</p>
+        <h2 data-i18n="path_title">Un parcours <span>en progression constante</span></h2>
+        <p class="section-intro" data-i18n="path_intro">Les étapes qui m'ont progressivement conduit vers les métiers des réseaux et de la cybersécurité.</p>
       </div>
       <div class="timeline">
         <article class="timeline-item reveal">
-          <div class="timeline-meta"><span>2026 — TODAY</span><span class="timeline-dot"></span></div>
+          <div class="timeline-meta"><span data-i18n="tl1_meta">2026 — AUJOURD'HUI</span><span class="timeline-dot"></span></div>
           <div class="timeline-content">
-            <p class="timeline-type">CURRENT FORMATION</p>
-            <h3>Networks and Telecommunications</h3>
+            <p class="timeline-type" data-i18n="tl1_type">FORMATION ACTUELLE</p>
+            <h3 data-i18n="tl1_title">Réseaux et Télécommunications</h3>
             <p>IUT de Béziers</p>
-            <p class="timeline-description">An introduction to networks, operating systems, programming, electronics, and the technical basics of telecommunications.</p>
+            <p class="timeline-description" data-i18n="tl1_desc">Une initiation aux réseaux, aux systèmes d'exploitation, à la programmation, à l'électronique et aux bases techniques des télécommunications.</p>
           </div>
         </article>
         <article class="timeline-item reveal">
-          <div class="timeline-meta"><span>EXPERIENCE</span><span class="timeline-dot"></span></div>
+          <div class="timeline-meta"><span data-i18n="tl2_meta">EXPÉRIENCE</span><span class="timeline-dot"></span></div>
           <div class="timeline-content">
-            <p class="timeline-type">DISCOVERY INTERNSHIP</p>
+            <p class="timeline-type" data-i18n="tl2_type">STAGE DE DÉCOUVERTE</p>
             <h3>Mayotte Élec</h3>
-            <p>Discovering the work involved in electrical installations</p>
-            <p class="timeline-description">First experience in the professional world: installing sockets, running cables and discovering electrical connections.</p>
+            <p data-i18n="tl2_sub">Découverte des métiers de l'installation électrique</p>
+            <p class="timeline-description" data-i18n="tl2_desc">Première expérience du monde professionnel : pose de prises, tirage de câbles et découverte des raccordements électriques.</p>
           </div>
         </article>
         <article class="timeline-item reveal">
           <div class="timeline-meta"><span>2024</span><span class="timeline-dot"></span></div>
           <div class="timeline-content">
-            <p class="timeline-type">PREVIOUS FORMATION</p>
-            <h3>Baccalaureate STD2A</h3>
+            <p class="timeline-type" data-i18n="tl3_type">FORMATION PRÉCÉDENTE</p>
+            <h3 data-i18n="tl3_title">Baccalauréat STD2A</h3>
             <p>Lycée de Mamoudzou Nord · Mayotte</p>
-            <p class="timeline-description">This journey has given me a sensitivity to design, an eye for detail, and a talent for finding visual solutions.</p>
+            <p class="timeline-description" data-i18n="tl3_desc">Ce parcours m'a donné une sensibilité au design, un œil pour le détail et le goût de trouver des solutions visuelles.</p>
           </div>
         </article>
       </div>
@@ -139,35 +141,35 @@
 
     <section class="section skills-section" id="competences">
       <div class="section-head reveal">
-        <p class="section-index">03 / COMPETENCES</p>
-        <h2>Foundations that I <span>reinforce.</span></h2>
-        <p class="section-intro">I prefer to honestly present what I know and what I am still learning.</p>
+        <p class="section-index" data-i18n="skills_index">03 / COMPÉTENCES</p>
+        <h2 data-i18n="skills_title">Des bases que je <span>renforce.</span></h2>
+        <p class="section-intro" data-i18n="skills_intro">Je préfère présenter honnêtement ce que je sais et ce que j'apprends encore.</p>
       </div>
-   <div class="skills-grid">
-        <article class="skill-card reveal"><span class="skill-no">01</span><div class="skill-icon">&lt;/&gt;</div><h3>Web Development</h3><p>HTML, CSS and first steps in JavaScript.</p><span class="skill-tag">LEARNING</span></article>
-        <article class="skill-card reveal"><span class="skill-no">02</span><div class="skill-icon">Py</div><h3>Programming</h3><p>Python and programming logic. Gradually going deeper.</p><span class="skill-tag">LEARNING</span></article>
-        <article class="skill-card reveal"><span class="skill-no">03</span><div class="skill-icon">⌘</div><h3>Systems</h3><p>Discovering Linux, the terminal and essential commands.</p><span class="skill-tag">IN TRAINING</span></article>
-        <article class="skill-card reveal"><span class="skill-no">04</span><div class="skill-icon">↗</div><h3>Networking</h3><p>Addressing, protocols and how network infrastructures work.</p><span class="skill-tag">IN TRAINING</span></article>
-        <article class="skill-card reveal"><span class="skill-no">05</span><div class="skill-icon">▦</div><h3>Technical Environment</h3><p>VS Code, configuration and exploring PC components.</p><span class="skill-tag">PERSONAL PRACTICE</span></article>
-        <article class="skill-card skill-card-focus reveal"><span class="skill-no">06</span><div class="skill-icon">◈</div><h3>Cybersecurity</h3><p>A field I want to dive deeper into once I have consolidated my foundations in networking and systems.</p><span class="skill-tag">GOAL</span></article>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-no">01</span><div class="skill-icon">&lt;/&gt;</div><h3 data-i18n="s1_title">Développement web</h3><p data-i18n="s1_text">HTML, CSS et premières notions de JavaScript.</p><span class="skill-tag" data-i18n="tag_learning">EN APPRENTISSAGE</span></article>
+        <article class="skill-card reveal"><span class="skill-no">02</span><div class="skill-icon">Py</div><h3 data-i18n="s2_title">Programmation</h3><p data-i18n="s2_text">Python et logique de programmation. Approfondissement progressif.</p><span class="skill-tag" data-i18n="tag_learning">EN APPRENTISSAGE</span></article>
+        <article class="skill-card reveal"><span class="skill-no">03</span><div class="skill-icon">⌘</div><h3 data-i18n="s3_title">Systèmes</h3><p data-i18n="s3_text">Découverte de Linux, du terminal et des commandes essentielles.</p><span class="skill-tag" data-i18n="tag_training">EN FORMATION</span></article>
+        <article class="skill-card reveal"><span class="skill-no">04</span><div class="skill-icon">↗</div><h3 data-i18n="s4_title">Réseaux</h3><p data-i18n="s4_text">Adressage, protocoles et fonctionnement des infrastructures réseau.</p><span class="skill-tag" data-i18n="tag_training">EN FORMATION</span></article>
+        <article class="skill-card reveal"><span class="skill-no">05</span><div class="skill-icon">▦</div><h3 data-i18n="s5_title">Environnement technique</h3><p data-i18n="s5_text">VS Code, configuration et découverte des composants PC.</p><span class="skill-tag" data-i18n="tag_personal">PRATIQUE PERSONNELLE</span></article>
+        <article class="skill-card skill-card-focus reveal"><span class="skill-no">06</span><div class="skill-icon">◈</div><h3 data-i18n="s6_title">Cybersécurité</h3><p data-i18n="s6_text">Un domaine que je souhaite approfondir après avoir consolidé mes bases en réseaux et systèmes.</p><span class="skill-tag" data-i18n="tag_goal">OBJECTIF</span></article>
       </div>
     </section>
 
     <section class="section contact-section" id="contact">
       <div class="contact-panel reveal">
         <div>
-          <p class="section-index">04 / CONTACT</p>
-          <h2>On échange<br><span>quand vous voulez.</span></h2>
-          <p class="contact-text">To discuss a career, training or an opportunity, you can contact me here.</p>
+          <p class="section-index" data-i18n="contact_index">04 / CONTACT</p>
+          <h2 data-i18n="contact_title">On échange<br><span>quand vous voulez.</span></h2>
+          <p class="contact-text" data-i18n="contact_text">Pour échanger autour d'un parcours, d'une formation ou d'une opportunité, vous pouvez me contacter ici.</p>
         </div>
         <div class="contact-links">
           <a class="contact-link" href="mailto:nissam.yainssa17@gmail.com"><span>EMAIL</span><strong>nissam.yainssa17@gmail.com</strong><b>↗</b></a>
           <a class="contact-link" href="https://www.linkedin.com/in/nissam-yainssa-149417414/" target="_blank" rel="noopener"><span>LINKEDIN</span><strong>linkedin.com/in/nissam-yainssa</strong><b>↗</b></a>
           <a class="contact-link" href="https://github.com/Yn-len" target="_blank" rel="noopener"><span>GITHUB</span><strong>github.com/Yn-len</strong><b>↗</b></a>
-          <a class="contact-cv" href="CV 2026.pdf" target="_blank" rel="noopener">Consulter mon CV <span>↗</span></a>
+          <a class="contact-cv" href="CV 2026.pdf" target="_blank" rel="noopener" data-i18n="btn_cv2">Consulter mon CV <span>↗</span></a>
         </div>
       </div>
-      <footer class="footer"><a class="brand" href="#accueil">N<span>.</span>Y</a><span>© 2026 NISSAM YAINSSA</span><a href="#accueil">BACK TO THE TOP ↑</a></footer>
+      <footer class="footer"><a class="brand" href="#accueil">N<span>.</span>Y</a><span>© 2026 NISSAM YAINSSA</span><a href="#accueil" data-i18n="back_top">RETOUR EN HAUT ↑</a></footer>
     </section>
   </main>
 </body>
