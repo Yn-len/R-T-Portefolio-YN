@@ -24,6 +24,7 @@
       <a class="nav-link active" href="#accueil" data-i18n="nav_home">ACCUEIL</a>
       <a class="nav-link" href="#apropos" data-i18n="nav_about">À PROPOS</a>
       <a class="nav-link" href="#parcours" data-i18n="nav_career">PARCOURS</a>
+      <a class="nav-link" href="#projets" data-i18n="nav_projects">PROJETS</a>
       <a class="nav-link" href="#competences" data-i18n="nav_skills">COMPÉTENCES</a>
       <a class="nav-contact" href="#contact" data-i18n="nav_contact">CONTACT<span>↗</span></a>
       <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Passer le site en anglais" data-i18n-attr="aria-label:lang_aria">EN</button>
@@ -139,9 +140,59 @@
       </div>
     </section>
 
+    <section class="section projects-section" id="projets">
+      <div class="section-head reveal">
+        <p class="section-index" data-i18n="projects_index">03 / PROJETS</p>
+        <h2 data-i18n="projects_title">Des projets <span>documentés.</span></h2>
+        <p class="section-intro" data-i18n="projects_intro">Pour chaque projet : ce que je devais faire, ce que j'ai fait, avec quels outils, ce qui le prouve et ce que j'en retiens.</p>
+      </div>
+      <div class="projects-list">
+        <article class="project-card reveal">
+          <h3 data-i18n="p1_title">SAÉ 1.04 : Se présenter sur Internet</h3>
+          <dl class="project-facts">
+            <dt data-i18n="lbl_goal">Objectif</dt><dd data-i18n="p1_goal">Présenter mon parcours et mes compétences en ligne de façon claire, en montrant honnêtement ce que je maîtrise et ce que j'apprends encore.</dd>
+            <dt data-i18n="lbl_role">Mon rôle</dt><dd data-i18n="p1_role">J'ai créé ce portfolio et rédigé ses contenus, en français et en anglais.</dd>
+            <dt data-i18n="lbl_tools">Outils</dt><dd data-i18n="p1_tools">HTML, CSS, JavaScript, VS Code, GitHub.</dd>
+            <dt data-i18n="lbl_proof">Preuve</dt><dd data-i18n="p1_proof">Ce site et mon <a href="https://www.linkedin.com/in/nissam-yainssa-149417414/" target="_blank" rel="noopener">profil LinkedIn</a>.</dd>
+            <dt data-i18n="lbl_learned">Ce que j'ai appris</dt><dd data-i18n="p1_learned">Construire un site web de zéro, le publier sur GitHub et le proposer en deux langues.</dd>
+          </dl>
+        </article>
+        <article class="project-card reveal">
+          <h3 data-i18n="p2_title">SAÉ 1.01 : Se sensibiliser à l'hygiène informatique et à la cybersécurité</h3>
+          <dl class="project-facts">
+            <dt data-i18n="lbl_goal">Objectif</dt><dd data-i18n="p2_goal">Expliquer à des employés sans connaissances en réseaux ce qu'est le cryptojacking, comment le repérer et comment s'en protéger.</dd>
+            <dt data-i18n="lbl_role">Mon rôle</dt><dd data-i18n="p2_role">Présentation réalisée en binôme, entièrement en anglais, dans le rôle d'un membre du service informatique d'une entreprise internationale.</dd>
+            <dt data-i18n="lbl_tools">Outils</dt><dd data-i18n="p2_tools">Canva, recherches documentaires, MOOC de l'ANSSI.</dd>
+            <dt data-i18n="lbl_proof">Preuve</dt><dd data-i18n="p2_proof">Le diaporama de la présentation.</dd>
+            <dt data-i18n="lbl_learned">Ce que j'ai appris</dt><dd data-i18n="p2_learned">Rendre une menace technique compréhensible pour un public non spécialiste et présenter à l'oral en anglais.</dd>
+          </dl>
+        </article>
+        <article class="project-card reveal">
+          <h3 data-i18n="p3_title">R103 : Concevoir le réseau d'AdopteUnRT.com</h3>
+          <dl class="project-facts">
+            <dt data-i18n="lbl_goal">Objectif</dt><dd data-i18n="p3_goal">Concevoir le réseau d'une entreprise : plan d'adressage, serveurs DNS et web, VLAN et filtrage du trafic par ACL.</dd>
+            <dt data-i18n="lbl_role">Mon rôle</dt><dd data-i18n="p3_role">J'ai construit et configuré la maquette du réseau, du plan d'adressage jusqu'aux règles de filtrage.</dd>
+            <dt data-i18n="lbl_tools">Outils</dt><dd data-i18n="p3_tools">Packet Tracer, routeur et switchs Cisco, ligne de commande (CLI).</dd>
+            <dt data-i18n="lbl_proof">Preuve</dt><dd data-i18n="p3_proof">Les fichiers Packet Tracer du TP.</dd>
+            <dt data-i18n="lbl_learned">Ce que j'ai appris</dt><dd data-i18n="p3_learned">Segmenter un réseau avec des VLAN, configurer les sous-interfaces d'un routeur et filtrer le trafic avec des ACL.</dd>
+          </dl>
+        </article>
+        <article class="project-card reveal">
+          <h3 data-i18n="p4_title">R107 : Bataille navale en Python</h3>
+          <dl class="project-facts">
+            <dt data-i18n="lbl_goal">Objectif</dt><dd data-i18n="p4_goal">Programmer un jeu de bataille navale en mode texte, jouable dans le terminal.</dd>
+            <dt data-i18n="lbl_role">Mon rôle</dt><dd data-i18n="p4_role">J'ai écrit le programme étape par étape : grille, affichage, conversion des coordonnées, tirs, compteur de coups et fin de partie.</dd>
+            <dt data-i18n="lbl_tools">Outils</dt><dd data-i18n="p4_tools">Python, VS Code.</dd>
+            <dt data-i18n="lbl_proof">Preuve</dt><dd data-i18n="p4_proof">Le fichier bataille.py.</dd>
+            <dt data-i18n="lbl_learned">Ce que j'ai appris</dt><dd data-i18n="p4_learned">Manipuler des listes de listes, écrire des fonctions et des boucles, et découper un programme en étapes testables.</dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
     <section class="section skills-section" id="competences">
       <div class="section-head reveal">
-        <p class="section-index" data-i18n="skills_index">03 / COMPÉTENCES</p>
+        <p class="section-index" data-i18n="skills_index">04 / COMPÉTENCES</p>
         <h2 data-i18n="skills_title">Des bases que je <span>renforce.</span></h2>
         <p class="section-intro" data-i18n="skills_intro">Je préfère présenter honnêtement ce que je sais et ce que j'apprends encore.</p>
       </div>
@@ -158,7 +209,7 @@
     <section class="section contact-section" id="contact">
       <div class="contact-panel reveal">
         <div>
-          <p class="section-index" data-i18n="contact_index">04 / CONTACT</p>
+          <p class="section-index" data-i18n="contact_index">05 / CONTACT</p>
           <h2 data-i18n="contact_title">On échange<br><span>quand vous voulez.</span></h2>
           <p class="contact-text" data-i18n="contact_text">Pour échanger autour d'un parcours, d'une formation ou d'une opportunité, vous pouvez me contacter ici.</p>
         </div>
