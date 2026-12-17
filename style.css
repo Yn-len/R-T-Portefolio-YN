@@ -1309,5 +1309,28 @@ button {
     opacity: 0;
   }
 }
+/* ============================================================
+   BOUTON DE LANGUE FR / EN
+   ============================================================ */
 
+.lang-toggle {
+  font: 13px var(--mono);
+  color: var(--muted);
+  background: none;
+  border: 1px solid rgba(141,234,255,.4);
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.lang-toggle:hover {
+  background: var(--cyan);
+  color: #071016;
+}
+
+@media (max-width: 700px) {
+  .lang-toggle {
+    align-self: flex-start;
+  }
+}
 
